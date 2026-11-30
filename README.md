@@ -84,7 +84,7 @@ What has been checked: all modules import and run with the pinned dependencies (
 - A blink has to be a deliberate eye close of about 8 frames, roughly 0.3 s, not a natural flicker.
 - It hasn't been measured against a public anti-spoofing benchmark such as CASIA-FASD or OULU-NPU.
 
-A server-side version of the same idea is part of [Attendify](https://attendify.pro).
+A server-side version of the same idea is part of [Attendify](https://attendify.cc).
 
 ## Run it
 
